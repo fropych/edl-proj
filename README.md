@@ -5,6 +5,14 @@
 
 Проект для курса "Эффективные модели глубокого обучения". Содержит код для ускорения инференса модели `openai/whisper-large-v3` на CPU
 
+## Запуск
+* Весь код находится в main.ipynb
+* Для установки зависимостей использовался uv
+* Для эксперимента с onnx нужно конвертировать модель
+```sh
+optimum-cli export onnx --model openai/whisper-large-v3-turbo whisper-turbo/ --task automatic-speech-recognition-with-past --opset 18
+```
+
 ## Цель проекта
 
 * **Real Time обработка на CPU:** Достижение показателя RTF (Real Time Factor) < 1.0
